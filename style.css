@@ -1,0 +1,26 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: #222;
+    color: white;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    text-align: center;
+}
+
+#clock {
+    font-size: 60px;
+    margin: 20px 0;
+    font-weight: bold;
+}
+
+#countdown {
+    font-size: 30px;
+    color: #00ffcc;
+}
